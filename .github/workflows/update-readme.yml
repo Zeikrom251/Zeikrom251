@@ -16,20 +16,26 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v7
 
-    - name: Set up Node
-      uses: actions/setup-node@v7
-      with:
-        node-version: 24
-
-    # Met en avant le projet du jour et reprend la photo de profil GitHub
-    - name: Build the cards
+    # Un projet par jour, à tour de rôle. Ses images sont dans assets/.
+    - name: Pick the project of the day
       run: |
-        npm ci
-        npm run build
+        projects=(
+          "undercut|Undercut. Motorsport predictions between friends, across a full season."
+          "pieride|Piéride. Your school life on your computer: PRONOTE, ÉcoleDirecte, Skolengo and more in one desktop app."
+          "stewardpad|StewardPad. Race control for Le Mans Ultimate leagues, on your own PC."
+          "emeraldcast|EmeraldCast. Several Twitch streams on one screen, with one merged chat."
+        )
+        day=$(( $(date +%s) / 86400 ))
+        IFS='|' read -r slug alt <<< "${projects[day % ${#projects[@]}]}"
+        sed -i -E "/<!-- project-of-the-day -->/,/<!-- \/project-of-the-day -->/ {
+          s|/en/projects/[a-z]+|/en/projects/$slug|
+          s|assets/project-[a-z]+|assets/project-$slug|g
+          s|alt=\"[^\"]*\"|alt=\"Project of the day: $alt\"|
+        }" README.md
 
     - name: Commit and push changes
       run: |
-        git add assets README.md
+        git add README.md
         if git diff --cached --quiet; then
           echo "Nothing to update"
           exit 0
