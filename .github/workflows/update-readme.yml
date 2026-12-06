@@ -3,6 +3,10 @@ name: Update README Daily
 on:
   schedule:
     - cron: '0 10 * * *'  # Tous les jours à 10h UTC (tu peux changer l'heure)
+  workflow_dispatch:  # Bouton "Run workflow" dans l'onglet Actions
+
+permissions:
+  contents: write
 
 jobs:
   update-readme:
@@ -10,20 +14,27 @@ jobs:
 
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v3
+      uses: actions/checkout@v7
 
-    - name: Update README
+    - name: Set up Node
+      uses: actions/setup-node@v7
+      with:
+        node-version: 24
+
+    # Met en avant le projet du jour et reprend la photo de profil GitHub
+    - name: Build the cards
       run: |
-        # Définir la nouvelle ligne avec la date actuelle
-        NEW_LINE="🚀 Daily inspiration: $(date)"
-        
-        # Remplacer la ligne contenant "🚀 Daily inspiration:" par la nouvelle ligne
-        sed -i "/^🚀 Daily inspiration:/c\\$NEW_LINE" README.md
+        npm ci
+        npm run build
 
     - name: Commit and push changes
       run: |
+        git add assets README.md
+        if git diff --cached --quiet; then
+          echo "Nothing to update"
+          exit 0
+        fi
         git config user.name "GitHub Actions"
         git config user.email "actions@github.com"
-        git add README.md
         git commit -m "Daily update to README"
         git push

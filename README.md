@@ -1,49 +1,26 @@
 <div align="center">
-  <h1>🍃【 Zeikrom 】</h1>
-  <p>
-    Hi there! I'm <strong>Ryan</strong>, a 22 year old <strong>full stack web developer</strong> based in Paris.<br>
-    I build web and desktop apps end to end in <strong>TypeScript</strong>: React on the client, NestJS on the server, and Rust with Tauri for the desktop.
-  </p>
-  <p>
-    🌐 <a href="https://www.ryanchikhi.com">Portfolio</a> · 📁 <a href="https://github.com/Zeikrom251?tab=repositories">Repositories</a>
-  </p>
-  <a href="https://discord.com/users/680179967233228835"><img src="https://lanyard.cnrad.dev/api/680179967233228835?theme=dark&hideBadges=true" /></a>
-</div>
 
-<br>
+<picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Hi, I'm Ryan Chikhi, a fullstack developer in Paris. Almost 2 years of building web and desktop apps end to end, in TypeScript with React, NestJS, Rust and Tauri."></picture>
 
-<div align="center">
-  <h2>🎯 « Skills »</h2>
+<a href="https://www.ryanchikhi.com/en/projects"><img src="assets/button-projects.svg" alt="View projects"></a>&nbsp;<a href="https://www.ryanchikhi.com/cv/en/resume_CHIKHI.pdf"><img src="assets/button-cv.svg" alt="Download CV"></a>&nbsp;<a href="https://www.ryanchikhi.com/en"><img src="assets/button-portfolio.svg" alt="Portfolio"></a>
 
-  <h4>Every day</h4>
-  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,nestjs,prisma,mysql,postgres" />
+<a href="https://discord.com/users/680179967233228835"><img src="https://lanyard.cnrad.dev/api/680179967233228835?theme=light&hideBadges=true" alt="Discord status"></a>
 
-  <h4>Front-end</h4>
-  <img src="https://skillicons.dev/icons?i=html,css,js,sass,tailwind,vite" />
+<!-- project-of-the-day -->
+<a href="https://www.ryanchikhi.com/en/projects/pieride"><picture><source media="(max-width: 600px)" srcset="assets/project-pieride-mobile.svg"><img src="assets/project-pieride.svg" width="100%" alt="Project of the day: Piéride. Your school life on your computer: PRONOTE, ÉcoleDirecte, Skolengo and more in one desktop app."></picture></a>
+<!-- /project-of-the-day -->
 
-  <h4>Desktop, bots & more</h4>
-  <img src="https://skillicons.dev/icons?i=rust,tauri,discordjs,graphql,cpp,arduino" />
+<picture><source media="(max-width: 600px)" srcset="assets/skills-mobile.svg"><img src="assets/skills.svg" width="100%" alt="Technical skills. Every day: TypeScript, React, Node.js, NestJS, Prisma, MySQL, PostgreSQL. Front-end: HTML, CSS, JavaScript, Sass, Tailwind CSS, Vite. Desktop, bots and more: Rust, Tauri, discord.js, GraphQL, C++, Arduino. DevOps and tools: Railway, Docker, GitHub Actions, Git, GitHub, GitLab, Figma, VS Code, Ubuntu, Linux, Fedora, Discord. AI: Claude, GitHub Copilot, Mistral."></picture>
 
-  <h4>DevOps & tools</h4>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=railway" />
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,gitlab,figma,vscode,ubuntu,linux" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=fedora,discord" />
+<details>
+  <summary><h2>📊 « Stats »</h2></summary>
+  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zeikrom251&theme=city_lights" alt="Zeikrom's GitHub contributions" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Zeikrom251&theme=city_lights" alt="Zeikrom's most committed languages" />
+</details>
 
-  <h4>AI</h4>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=claude,githubcopilot,mistral" />
-</div>
+<img src="assets/band.svg" width="100%" alt="">
 
-<br>
+Thanks for visiting my GitHub! 😄
 
-<div align="center">
-  <details>
-    <summary><h2>📊 « Stats »</h2></summary>
-    <br>
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zeikrom251&theme=city_lights" alt="Zeikrom's GitHub contributions" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Zeikrom251&theme=city_lights" alt="Zeikrom's most committed languages" />
-  </details>
-</div>
-
-<div align="center">
-  <p>Thanks for visiting my GitHub! 😄</p>
 </div>
