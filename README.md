@@ -7,7 +7,7 @@
 <a href="https://discord.com/users/680179967233228835"><img src="https://lanyard.cnrad.dev/api/680179967233228835?theme=light&hideBadges=true" alt="Discord status"></a>
 
 <!-- project-of-the-day -->
-<a href="https://www.ryanchikhi.com/en/projects/pieride"><picture><source media="(max-width: 600px)" srcset="assets/project-pieride-mobile.svg"><img src="assets/project-pieride.svg" width="100%" alt="Project of the day: Piéride. Your school life on your computer: PRONOTE, ÉcoleDirecte, Skolengo and more in one desktop app."></picture></a>
+<a href="https://www.ryanchikhi.com/en/projects/stewardpad"><picture><source media="(max-width: 600px)" srcset="assets/project-stewardpad-mobile.svg"><img src="assets/project-stewardpad.svg" width="100%" alt="Project of the day: StewardPad. Race control for Le Mans Ultimate leagues, on your own PC."></picture></a>
 <!-- /project-of-the-day -->
 
 <picture><source media="(max-width: 600px)" srcset="assets/skills-mobile.svg"><img src="assets/skills.svg" width="100%" alt="Technical skills. Every day: TypeScript, React, Node.js, NestJS, Prisma, MySQL, PostgreSQL. Front-end: HTML, CSS, JavaScript, Sass, Tailwind CSS, Vite. Desktop, bots and more: Rust, Tauri, discord.js, GraphQL, C++, Arduino. DevOps and tools: Railway, Docker, GitHub Actions, Git, GitHub, GitLab, Figma, VS Code, Ubuntu, Linux, Fedora, Discord. AI: Claude, GitHub Copilot, Mistral."></picture>
